@@ -17,4 +17,4 @@ app.use("/api/monitors", monitorRoutes)
 
 
 const PORT = process.env.PORT || 3000
-app.listen(PORT, ()=> console.log(`Server on ${PORT}`))
+app.listen(PORT, ()=> console.log(`Server on ${PORT}`)) 
